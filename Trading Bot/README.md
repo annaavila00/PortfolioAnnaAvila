@@ -1,8 +1,8 @@
-# Trading Bot en Railway Cloud
-Bot de trading automático funcionando 24/7
+# Trading Bot on Railway Cloud
+Automated trading bot running 24/7
 
-## Características
-- 🤖 Bot automático cada 3 horas
-- 📊 Dashboard web en tiempo real
-- 🌍 50 empresas de 5 mercados globales
-- ☁️ Funcionando en Railway Cloud
+## Features
+- Automatic bot every 3 hours
+- Real-time web dashboard
+- 50 companies from 5 global markets
+- Running on Railway Cloud
