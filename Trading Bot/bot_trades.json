@@ -1,0 +1,197 @@
+[
+  {
+    "timestamp": "2025-07-10T18:29:50.463661",
+    "symbol": "SAN.MC",
+    "action": "BUY",
+    "quantity": 108,
+    "price": 7.341000080108643,
+    "total_value": 792.8280086517334,
+    "market": "Spain_IBEX35"
+  },
+  {
+    "timestamp": "2025-07-10T18:29:51.093664",
+    "symbol": "IBE.MC",
+    "action": "BUY",
+    "quantity": 47,
+    "price": 15.574999809265137,
+    "total_value": 732.0249910354614,
+    "market": "Spain_IBEX35"
+  },
+  {
+    "timestamp": "2025-07-10T18:29:51.378772",
+    "symbol": "TEF.MC",
+    "action": "BUY",
+    "quantity": 151,
+    "price": 4.489999771118164,
+    "total_value": 677.9899654388428,
+    "market": "Spain_IBEX35"
+  },
+  {
+    "timestamp": "2025-07-10T18:29:51.623081",
+    "symbol": "REP.MC",
+    "action": "BUY",
+    "quantity": 48,
+    "price": 12.8149995803833,
+    "total_value": 615.1199798583984,
+    "market": "Spain_IBEX35"
+  },
+  {
+    "timestamp": "2025-07-10T18:29:52.723498",
+    "symbol": "BKT.MC",
+    "action": "BUY",
+    "quantity": 49,
+    "price": 11.494999885559082,
+    "total_value": 563.254994392395,
+    "market": "Spain_IBEX35"
+  },
+  {
+    "timestamp": "2025-07-10T18:29:53.037817",
+    "symbol": "ELE.MC",
+    "action": "BUY",
+    "quantity": 20,
+    "price": 26.15999984741211,
+    "total_value": 523.1999969482422,
+    "market": "Spain_IBEX35"
+  },
+  {
+    "timestamp": "2025-07-10T18:29:54.985052",
+    "symbol": "VNA.DE",
+    "action": "BUY",
+    "quantity": 17,
+    "price": 28.610000610351562,
+    "total_value": 486.37001037597656,
+    "market": "Germany_DAX"
+  },
+  {
+    "timestamp": "2025-07-10T18:29:55.974717",
+    "symbol": "TTE.PA",
+    "action": "BUY",
+    "quantity": 8,
+    "price": 53.5,
+    "total_value": 428.0,
+    "market": "France_CAC40"
+  },
+  {
+    "timestamp": "2025-07-10T18:29:56.320728",
+    "symbol": "BNP.PA",
+    "action": "BUY",
+    "quantity": 5,
+    "price": 77.91000366210938,
+    "total_value": 389.5500183105469,
+    "market": "France_CAC40"
+  },
+  {
+    "timestamp": "2025-07-10T18:29:56.546353",
+    "symbol": "SAF.PA",
+    "action": "BUY",
+    "quantity": 1,
+    "price": 276.0,
+    "total_value": 276.0,
+    "market": "France_CAC40"
+  },
+  {
+    "timestamp": "2025-07-10T18:29:57.021077",
+    "symbol": "SU.PA",
+    "action": "BUY",
+    "quantity": 1,
+    "price": 225.4499969482422,
+    "total_value": 225.4499969482422,
+    "market": "France_CAC40"
+  },
+  {
+    "timestamp": "2025-07-10T18:29:58.482375",
+    "symbol": "VOD.L",
+    "action": "BUY",
+    "quantity": 4,
+    "price": 80.83999633789062,
+    "total_value": 323.3599853515625,
+    "market": "UK_FTSE100"
+  },
+  {
+    "timestamp": "2025-07-10T18:29:59.141159",
+    "symbol": "GOOGL",
+    "action": "BUY",
+    "quantity": 1,
+    "price": 176.69000244140625,
+    "total_value": 176.69000244140625,
+    "market": "USA_SP500"
+  },
+  {
+    "timestamp": "2025-07-10T18:29:59.333854",
+    "symbol": "AMZN",
+    "action": "BUY",
+    "quantity": 1,
+    "price": 222.0928955078125,
+    "total_value": 222.0928955078125,
+    "market": "USA_SP500"
+  },
+  {
+    "timestamp": "2025-07-14T20:47:58.879544",
+    "symbol": "AIR.PA",
+    "action": "BUY",
+    "quantity": 1,
+    "price": 183.0,
+    "total_value": 183.0,
+    "market": "France_CAC40"
+  },
+  {
+    "timestamp": "2025-07-14T20:48:00.831747",
+    "symbol": "AAPL",
+    "action": "BUY",
+    "quantity": 1,
+    "price": 209.25999450683594,
+    "total_value": 209.25999450683594,
+    "market": "USA_SP500"
+  },
+  {
+    "timestamp": "2025-07-16T10:19:07.088000",
+    "symbol": "REP.MC",
+    "action": "SELL",
+    "quantity": 48,
+    "price": 12.98,
+    "total_value": 623.28,
+    "market": "Spain_IBEX35",
+    "reason": "Sobrecompra (RSI: 81.5)",
+    "gain_loss": 8.16,
+    "gain_loss_pct": 1.3
+  },
+  {
+    "timestamp": "2025-07-15T16:18:00.137000",
+    "symbol": "JNJ",
+    "action": "BUY",
+    "quantity": 1,
+    "price": 155.32,
+    "total_value": 155.32,
+    "market": "USA_SP500"
+  },
+  {
+    "timestamp": "2025-07-16T16:19:37.393000",
+    "symbol": "JNJ",
+    "action": "SELL",
+    "quantity": 1,
+    "price": 165.0,
+    "total_value": 165.0,
+    "market": "USA_SP500",
+    "reason": "Sobrecompra (RSI: 81.0)",
+    "gain_loss": 9.68,
+    "gain_loss_pct": 6.2
+  },
+  {
+  "timestamp": "2025-07-17T21:02:48.000000",
+  "symbol": "BMW.DE",
+  "action": "BUY",
+  "quantity": 3,
+  "price": 83.84,
+  "total_value": 251.52,
+  "market": "Germany_DAX"
+},
+{
+  "timestamp": "2025-07-17T21:02:47.000000",
+  "symbol": "SIE.DE",
+  "action": "BUY",
+  "quantity": 1,
+  "price": 226.00,
+  "total_value": 226.00,
+  "market": "Germany_DAX"
+}
+]
